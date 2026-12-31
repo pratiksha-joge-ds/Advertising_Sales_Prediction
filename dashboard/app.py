@@ -421,8 +421,26 @@ elif page == "Marketing Optimization":
         "The dataset contains no profit, conversion or campaign outcome data."
     )
 
+
 # Footer
-st.markdown(
-    '<div class="footer">Advertising Sales Prediction | Data Science Portfolio Project</div>',
-    unsafe_allow_html=True
-)
+st.markdown("""
+<div class="footer">
+    <strong style="font-size: 17px; color: #7A1F3D;">
+        Created with 💜 by Pratiksha Joge
+    </strong>
+    <br>
+    Data Science & Machine Learning Enthusiast
+    <br><br>
+    <a href="https://github.com/pratiksha-joge-ds/Advertising_Sales_Prediction"
+       target="_blank"
+       style="
+           color: #B83B66;
+           font-weight: 700;
+           text-decoration: none;
+       ">
+       💻 View GitHub Repository
+    </a>
+    <br><br>
+    Advertising Sales Prediction | Data Science Portfolio Project
+</div>
+""", unsafe_allow_html=True)
