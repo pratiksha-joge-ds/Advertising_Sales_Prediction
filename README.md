@@ -105,6 +105,10 @@ The analysis compares different channel allocations while maintaining a fixed to
 
 ## 📊 Interactive Dashboard
 
+🌐 **Live Dashboard:** [Click here to explore](https://advertising-sales-prediction-pratiksha.streamlit.app/)
+
+💻 **GitHub Repository:** [View Source Code](https://github.com/pratiksha-joge-ds/Advertising_Sales_Prediction)
+
 The Streamlit dashboard includes five sections:
 
 1. Overview
@@ -169,7 +173,7 @@ Advertising_Sales_Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/pratiksha-joge-ds/Advertising_Sales_Prediction.git 
 ```
 
 ### 2. Navigate to the project folder
