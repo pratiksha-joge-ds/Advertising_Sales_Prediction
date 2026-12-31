@@ -1,0 +1,32 @@
+
+MARKETING BUDGET OPTIMIZATION REPORT
+====================================
+
+1. DATASET INFORMATION
+Total Records: 200
+Average Total Advertising Budget: 200.86
+
+2. CURRENT AVERAGE BUDGET
+TV: 147.04
+Radio: 23.26
+Newspaper: 30.55
+
+3. MODEL-SUGGESTED BUDGET
+TV: 150.65
+Radio: 40.17
+Newspaper: 10.04
+
+4. SALES PREDICTION
+Current Budget Predicted Sales: 14.913
+Model-Suggested Predicted Sales: 18.124
+Difference: 3.211
+
+5. BUDGET OPTIMIZATION
+Valid Scenarios Evaluated: 55
+
+6. IMPORTANT LIMITATIONS
+- Results are based on a historical dataset of 200 records.
+- Predictions are model-based estimates.
+- The dataset does not contain profit, ROI or conversion data.
+- Budget optimization does not establish causal business impact.
+- Results should be validated with real campaign experiments.
